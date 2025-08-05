@@ -1,0 +1,33 @@
+header { 
+    align-items: center;
+    display: flex; 
+    justify-content: space-around;
+}
+.box div { 
+    background-color: rgb(255, 0, 0);
+    width: 400px;
+    height: 400px;
+    color: rgb(255, 255, 255);
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    font-size: 40px;
+    font-weight: 40px;
+    font: bold;
+}
+.box { 
+    display: flex;
+     align-items: center;
+     justify-content: space-around;
+    }
+ h1 { text-align: center;}
+footer { 
+    align-items: center;
+    display: flex;
+    justify-content: space-around;}
+
+
+
+
+
+
